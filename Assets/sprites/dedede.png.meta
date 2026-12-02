@@ -1,0 +1,4784 @@
+fileFormatVersion: 2
+guid: 9792f5c90850af3409c5f77789fefd32
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -57216089805617405
+    second: dedede_0
+  - first:
+      213: 7991809250954851192
+    second: dedede_1
+  - first:
+      213: -5649217318383626360
+    second: dedede_2
+  - first:
+      213: -4267257114322841008
+    second: dedede_3
+  - first:
+      213: -7039342643555643641
+    second: dedede_4
+  - first:
+      213: 6612274184725399034
+    second: dedede_5
+  - first:
+      213: -4510882484587495168
+    second: dedede_6
+  - first:
+      213: -5297506548811542320
+    second: dedede_7
+  - first:
+      213: -7360152807648520750
+    second: dedede_8
+  - first:
+      213: -5842997767334759328
+    second: dedede_9
+  - first:
+      213: -8175788332785913500
+    second: dedede_10
+  - first:
+      213: 2779063418371748596
+    second: dedede_11
+  - first:
+      213: -7161428741677802730
+    second: dedede_12
+  - first:
+      213: 4367984744090461650
+    second: dedede_13
+  - first:
+      213: 7888984401635475958
+    second: dedede_14
+  - first:
+      213: -8415950822842799843
+    second: dedede_15
+  - first:
+      213: -7027782321954409760
+    second: dedede_16
+  - first:
+      213: 4570741682894610245
+    second: dedede_17
+  - first:
+      213: -5922427986068971576
+    second: dedede_18
+  - first:
+      213: 3181491179298290378
+    second: dedede_19
+  - first:
+      213: 1862219209636171489
+    second: dedede_20
+  - first:
+      213: -8610799600048480202
+    second: dedede_21
+  - first:
+      213: -4361180216169585004
+    second: dedede_22
+  - first:
+      213: -1328753360728286801
+    second: dedede_23
+  - first:
+      213: -3489098999903725847
+    second: dedede_24
+  - first:
+      213: -5498049521022500332
+    second: dedede_25
+  - first:
+      213: -3506178277973552523
+    second: dedede_26
+  - first:
+      213: -8528435889655529898
+    second: dedede_27
+  - first:
+      213: -8146766446344131254
+    second: dedede_28
+  - first:
+      213: -5502098748313309240
+    second: dedede_29
+  - first:
+      213: 3582016493206507905
+    second: dedede_30
+  - first:
+      213: -5779123085905918367
+    second: dedede_31
+  - first:
+      213: 6190143857094650545
+    second: dedede_32
+  - first:
+      213: 3040855776363167199
+    second: dedede_33
+  - first:
+      213: 7337374335168739802
+    second: dedede_34
+  - first:
+      213: -9222405674532172257
+    second: dedede_35
+  - first:
+      213: 1894980969951443208
+    second: dedede_36
+  - first:
+      213: -7387053993811256414
+    second: dedede_37
+  - first:
+      213: 4350828924273030897
+    second: dedede_38
+  - first:
+      213: -2339211740973725281
+    second: dedede_39
+  - first:
+      213: -2903284025766127935
+    second: dedede_40
+  - first:
+      213: 1860991038581897302
+    second: dedede_41
+  - first:
+      213: 3343711005065602575
+    second: dedede_42
+  - first:
+      213: -6619133416971966723
+    second: dedede_43
+  - first:
+      213: 1871118949455805612
+    second: dedede_44
+  - first:
+      213: 8902351551895450656
+    second: dedede_45
+  - first:
+      213: -7085186411559073501
+    second: dedede_46
+  - first:
+      213: 2607205702931719212
+    second: dedede_47
+  - first:
+      213: 3488949227067818987
+    second: dedede_48
+  - first:
+      213: 5191961087482615529
+    second: dedede_49
+  - first:
+      213: 412389354269894532
+    second: dedede_50
+  - first:
+      213: 4120258945687188088
+    second: dedede_51
+  - first:
+      213: -6409606044364864591
+    second: dedede_52
+  - first:
+      213: -2917722398328942552
+    second: dedede_53
+  - first:
+      213: 7173277231513409662
+    second: dedede_54
+  - first:
+      213: 9017299250628780724
+    second: dedede_55
+  - first:
+      213: -8635744443291406501
+    second: dedede_56
+  - first:
+      213: 8768956380156680838
+    second: dedede_57
+  - first:
+      213: 1295649830930495094
+    second: dedede_58
+  - first:
+      213: -6237464934028197672
+    second: dedede_59
+  - first:
+      213: -5499879755493217647
+    second: dedede_60
+  - first:
+      213: 725800786078703881
+    second: dedede_61
+  - first:
+      213: -2877962849526626902
+    second: dedede_62
+  - first:
+      213: 1659729614164567760
+    second: dedede_63
+  - first:
+      213: -6640025951162054295
+    second: dedede_64
+  - first:
+      213: -3007132154400364054
+    second: dedede_65
+  - first:
+      213: -1348999732693218255
+    second: dedede_66
+  - first:
+      213: -3038498615896596479
+    second: dedede_67
+  - first:
+      213: -3870929743992957306
+    second: dedede_68
+  - first:
+      213: 1201113108722696171
+    second: dedede_69
+  - first:
+      213: -3752395670403832383
+    second: dedede_70
+  - first:
+      213: 4041484764133622447
+    second: dedede_71
+  - first:
+      213: 4422903340004023169
+    second: dedede_72
+  - first:
+      213: 4134178802951681864
+    second: dedede_73
+  - first:
+      213: -2277146965842488765
+    second: dedede_74
+  - first:
+      213: 6169567989292341551
+    second: dedede_75
+  - first:
+      213: 2757114130469033815
+    second: dedede_76
+  - first:
+      213: 8071830687421849568
+    second: dedede_77
+  - first:
+      213: -5692415797689186681
+    second: dedede_78
+  - first:
+      213: -8225633566783446466
+    second: dedede_79
+  - first:
+      213: -3253082612492234756
+    second: dedede_80
+  - first:
+      213: 7602827747958812269
+    second: dedede_81
+  - first:
+      213: -4997139306488175851
+    second: dedede_82
+  - first:
+      213: 5093138444833551829
+    second: dedede_83
+  - first:
+      213: -3149032992572590167
+    second: dedede_84
+  - first:
+      213: -2882933352342022364
+    second: dedede_85
+  - first:
+      213: -8490259205383565787
+    second: dedede_86
+  - first:
+      213: -9135488824258007098
+    second: dedede_87
+  - first:
+      213: 8471960912924936476
+    second: dedede_88
+  - first:
+      213: 3170642852139760166
+    second: dedede_89
+  - first:
+      213: 2605878043438365095
+    second: dedede_90
+  - first:
+      213: -2254891912749880372
+    second: dedede_91
+  - first:
+      213: -5830068045509626465
+    second: dedede_92
+  - first:
+      213: 5022931945770299861
+    second: dedede_93
+  - first:
+      213: -3556918997584126352
+    second: dedede_94
+  - first:
+      213: -6594531576546348565
+    second: dedede_95
+  - first:
+      213: -5793500109601387288
+    second: dedede_96
+  - first:
+      213: -6562714052071197854
+    second: dedede_97
+  - first:
+      213: 6867741051233844439
+    second: dedede_98
+  - first:
+      213: -3458495179695316403
+    second: dedede_99
+  - first:
+      213: -4651500379509385526
+    second: dedede_100
+  - first:
+      213: -3054637347003357332
+    second: dedede_101
+  - first:
+      213: 24584093328529464
+    second: dedede_102
+  - first:
+      213: -3483550537622914707
+    second: dedede_103
+  - first:
+      213: 1239938733285833378
+    second: dedede_104
+  - first:
+      213: -395622190420811148
+    second: dedede_105
+  - first:
+      213: 5967335787770226988
+    second: dedede_106
+  - first:
+      213: 1288702848594113492
+    second: dedede_107
+  - first:
+      213: 703654791251429741
+    second: dedede_108
+  - first:
+      213: -8988188631679881378
+    second: dedede_109
+  - first:
+      213: 681940737913933486
+    second: dedede_110
+  - first:
+      213: -8839046389780601981
+    second: dedede_111
+  - first:
+      213: 7943971552341496542
+    second: dedede_112
+  - first:
+      213: -1122415152749165322
+    second: dedede_113
+  - first:
+      213: -3896328101587238707
+    second: dedede_114
+  - first:
+      213: 3939851415199873789
+    second: dedede_115
+  - first:
+      213: -6892527697670101290
+    second: dedede_116
+  - first:
+      213: 8434249136447572076
+    second: dedede_117
+  - first:
+      213: -5349222724814201933
+    second: dedede_118
+  - first:
+      213: 3625126982773589212
+    second: dedede_119
+  - first:
+      213: 2815429178564662952
+    second: dedede_120
+  - first:
+      213: 2006560121263359869
+    second: dedede_121
+  - first:
+      213: -3023271480392417831
+    second: dedede_122
+  - first:
+      213: -3600881138111738167
+    second: dedede_123
+  - first:
+      213: -1196589327884814002
+    second: dedede_124
+  - first:
+      213: 8675922132738673743
+    second: dedede_125
+  - first:
+      213: -1627487039345299163
+    second: dedede_126
+  - first:
+      213: -4196054620928227412
+    second: dedede_127
+  - first:
+      213: -5543662749583480726
+    second: dedede_128
+  - first:
+      213: 4876954177902136601
+    second: dedede_129
+  - first:
+      213: 6090867427608726780
+    second: dedede_130
+  - first:
+      213: -2124478920339849407
+    second: dedede_131
+  - first:
+      213: 8465808712958403358
+    second: dedede_132
+  - first:
+      213: -7084387862792327755
+    second: dedede_133
+  - first:
+      213: 5491915551800761721
+    second: dedede_134
+  - first:
+      213: -1695000730892538833
+    second: dedede_135
+  - first:
+      213: 5796618327450079476
+    second: dedede_136
+  - first:
+      213: -8137805764555145938
+    second: dedede_137
+  - first:
+      213: -6143299653749271514
+    second: dedede_138
+  - first:
+      213: 2444921897338455091
+    second: dedede_139
+  - first:
+      213: 843700053807795323
+    second: dedede_140
+  - first:
+      213: -3012731533269399789
+    second: dedede_141
+  - first:
+      213: -3116863460653537660
+    second: dedede_142
+  - first:
+      213: 4042066610778148980
+    second: dedede_143
+  - first:
+      213: 5507940317439326747
+    second: dedede_144
+  - first:
+      213: 1496752052181020398
+    second: dedede_145
+  - first:
+      213: -7954845446877470552
+    second: dedede_146
+  - first:
+      213: 5529179587442264360
+    second: dedede_147
+  - first:
+      213: 8487055463670316591
+    second: dedede_148
+  - first:
+      213: 9019987933406384431
+    second: dedede_149
+  - first:
+      213: 5460883949069906623
+    second: dedede_150
+  - first:
+      213: 8740870408753941440
+    second: dedede_151
+  - first:
+      213: 4690278913170338851
+    second: dedede_152
+  - first:
+      213: -3017666636865394441
+    second: dedede_153
+  - first:
+      213: 1782083472810183279
+    second: dedede_154
+  - first:
+      213: -9055174116944069539
+    second: dedede_155
+  - first:
+      213: 8571174526418436144
+    second: dedede_156
+  - first:
+      213: 7307360483073145794
+    second: dedede_157
+  - first:
+      213: -2149403414119609663
+    second: dedede_158
+  - first:
+      213: -7004026461421072563
+    second: dedede_159
+  - first:
+      213: -6384607913314713115
+    second: dedede_160
+  - first:
+      213: -2747144216171455337
+    second: dedede_161
+  - first:
+      213: -2878746928767291494
+    second: dedede_162
+  - first:
+      213: 1126692409791425552
+    second: dedede_163
+  - first:
+      213: 4960635127562012428
+    second: dedede_164
+  - first:
+      213: -7630088405776444176
+    second: dedede_165
+  - first:
+      213: 3891599691570457650
+    second: dedede_166
+  - first:
+      213: 6645424314682930132
+    second: dedede_167
+  - first:
+      213: -8504716050178705030
+    second: dedede_168
+  - first:
+      213: -7373656155403380912
+    second: dedede_169
+  - first:
+      213: -2317210629951012921
+    second: dedede_170
+  - first:
+      213: 7253407471583878259
+    second: dedede_171
+  - first:
+      213: -4369054002878304130
+    second: dedede_172
+  - first:
+      213: 8726427195827269712
+    second: dedede_173
+  - first:
+      213: 5111042756677961436
+    second: dedede_174
+  - first:
+      213: -5239016076613731432
+    second: dedede_175
+  - first:
+      213: -4631733947614769733
+    second: dedede_176
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: tvOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: dedede_0
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 1154
+        width: 63
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30703bbf44ab43ff0800000000000000
+      internalID: -57216089805617405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_1
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 1216
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87338dbdb2c98ee60800000000000000
+      internalID: 7991809250954851192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_2
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 1216
+        width: 61
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88752ce97c2f991b0800000000000000
+      internalID: -5649217318383626360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_3
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 1216
+        width: 61
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 052578f6348a7c4c0800000000000000
+      internalID: -4267257114322841008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_4
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1216
+        width: 60
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70f4b96692b3f4e90800000000000000
+      internalID: -7039342643555643641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_5
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 1216
+        width: 55
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af50b02765483cb50800000000000000
+      internalID: 6612274184725399034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_6
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 1216
+        width: 58
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00181aaa7402661c0800000000000000
+      internalID: -4510882484587495168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_7
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 1216
+        width: 57
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d058ca7cd97b76b0800000000000000
+      internalID: -5297506548811542320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_8
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 1216
+        width: 56
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d51487640c7bd990800000000000000
+      internalID: -7360152807648520750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_9
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 1220
+        width: 38
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0647c96fc7089eea0800000000000000
+      internalID: -5842997767334759328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_10
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 1216
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 461338914d3c98e80800000000000000
+      internalID: -8175788332785913500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_11
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 1095
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f2b4547477319620800000000000000
+      internalID: 2779063418371748596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_12
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1153
+        width: 67
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61b9508908e7d9c90800000000000000
+      internalID: -7161428741677802730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_13
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 1153
+        width: 67
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d566df6bf23e9c30800000000000000
+      internalID: 4367984744090461650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_14
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 1153
+        width: 64
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f18412048d4b7d60800000000000000
+      internalID: 7888984401635475958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_15
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 1153
+        width: 60
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d196c45f059843b80800000000000000
+      internalID: -8415950822842799843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_16
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 1153
+        width: 62
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e23325863d487e90800000000000000
+      internalID: -7027782321954409760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_17
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 1153
+        width: 63
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f110108598e6f30800000000000000
+      internalID: 4570741682894610245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_18
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 1153
+        width: 59
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cfd682002f4fcda0800000000000000
+      internalID: -5922427986068971576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_19
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 1162
+        width: 39
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acafc1e0f5de62c20800000000000000
+      internalID: 3181491179298290378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_20
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 1157
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eec544318ee7d910800000000000000
+      internalID: 1862219209636171489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_21
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 1090
+        width: 66
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 630e80fb26b408880800000000000000
+      internalID: -8610799600048480202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_22
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 1090
+        width: 66
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49620cd23b9f973c0800000000000000
+      internalID: -4361180216169585004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_23
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 1090
+        width: 65
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa91fa3cbd15f8de0800000000000000
+      internalID: -1328753360728286801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_24
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 1090
+        width: 65
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e6519412fa349fc0800000000000000
+      internalID: -3489098999903725847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_25
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 1090
+        width: 61
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41282fd271103b3b0800000000000000
+      internalID: -5498049521022500332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_26
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 1090
+        width: 61
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5721236ce6d875fc0800000000000000
+      internalID: -3506178277973552523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_27
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 1090
+        width: 61
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65eb3637eb8e4a980800000000000000
+      internalID: -8528435889655529898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_28
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 1090
+        width: 60
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4d2699941fd0fe80800000000000000
+      internalID: -8146766446344131254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_29
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 1095
+        width: 39
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cfe9abf65e94a3b0800000000000000
+      internalID: -5502098748313309240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_30
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 1090
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1811a21b501e5b130800000000000000
+      internalID: 3582016493206507905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_31
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 1090
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16681572c2e6ccfa0800000000000000
+      internalID: -5779123085905918367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_32
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 1021
+        width: 61
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba61be8a0fc7e550800000000000000
+      internalID: 6190143857094650545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_33
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 1021
+        width: 65
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd325ba73a433a20800000000000000
+      internalID: 3040855776363167199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_34
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 1021
+        width: 63
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad9fccf251793d560800000000000000
+      internalID: 7337374335168739802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_35
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 1021
+        width: 61
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e86f2c6ee630080800000000000000
+      internalID: -9222405674532172257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_36
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 1021
+        width: 56
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 809b412f6235c4a10800000000000000
+      internalID: 1894980969951443208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_37
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1021
+        width: 61
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2abdf3ae789eb7990800000000000000
+      internalID: -7387053993811256414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_38
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 1021
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f6f9cddadf316c30800000000000000
+      internalID: 4350828924273030897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_39
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 1021
+        width: 58
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9986d4b053798fd0800000000000000
+      internalID: -2339211740973725281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_40
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 1026
+        width: 39
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6d4229f8675b7d0800000000000000
+      internalID: -2903284025766127935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_41
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 1021
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 658fbd85d7193d910800000000000000
+      internalID: 1860991038581897302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_42
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 952
+        width: 61
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f06ef70817f376e20800000000000000
+      internalID: 3343711005065602575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_43
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 952
+        width: 65
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6e7781a3d1424a0800000000000000
+      internalID: -6619133416971966723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_44
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 952
+        width: 63
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cacb0da55cc87f910800000000000000
+      internalID: 1871118949455805612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_45
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 952
+        width: 61
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 024306cd1918b8b70800000000000000
+      internalID: 8902351551895450656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_46
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 952
+        width: 56
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 329c8936f7c5cad90800000000000000
+      internalID: -7085186411559073501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_47
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 952
+        width: 61
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c242e93f5c7ae2420800000000000000
+      internalID: 2607205702931719212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_48
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 952
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be340c636dc3b6030800000000000000
+      internalID: 3488949227067818987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_49
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 952
+        width: 58
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e65d03d91d8d0840800000000000000
+      internalID: 5191961087482615529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_50
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 957
+        width: 39
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487e86acee919b500800000000000000
+      internalID: 412389354269894532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_51
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 952
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8727f485ea91e2930800000000000000
+      internalID: 4120258945687188088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_52
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 883
+        width: 61
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b38f6f13418c07a0800000000000000
+      internalID: -6409606044364864591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_53
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 883
+        width: 65
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 820176effea2287d0800000000000000
+      internalID: -2917722398328942552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_54
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 883
+        width: 63
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7811cbe2a99c8360800000000000000
+      internalID: 7173277231513409662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_55
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 883
+        width: 61
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b2ef1b84e1e32d70800000000000000
+      internalID: 9017299250628780724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_56
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 883
+        width: 56
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5fef86de2ca72880800000000000000
+      internalID: -8635744443291406501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_57
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 883
+        width: 61
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a522a2e5791b970800000000000000
+      internalID: 8768956380156680838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_58
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 883
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67638e518a21bf110800000000000000
+      internalID: 1295649830930495094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_59
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 883
+        width: 58
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d04b44a0b21079a0800000000000000
+      internalID: -6237464934028197672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_60
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 887
+        width: 39
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ae67280808ca3b0800000000000000
+      internalID: -5499879755493217647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_61
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 883
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 901abef28ff821a00800000000000000
+      internalID: 725800786078703881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_62
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 813
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa5c135590c6f08d0800000000000000
+      internalID: -2877962849526626902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_63
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 813
+        width: 61
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d6a97b5a4b880710800000000000000
+      internalID: 1659729614164567760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_64
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 813
+        width: 64
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9694c99e393e9d3a0800000000000000
+      internalID: -6640025951162054295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_65
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 813
+        width: 63
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae9af40fc358446d0800000000000000
+      internalID: -3007132154400364054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_66
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 813
+        width: 56
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c49b2f3e3674de0800000000000000
+      internalID: -1348999732693218255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_67
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 813
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 100a7f48b9515d5d0800000000000000
+      internalID: -3038498615896596479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_68
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 813
+        width: 59
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6865eca28e1b74ac0800000000000000
+      internalID: -3870929743992957306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_69
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 813
+        width: 59
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef3b7432063ba010800000000000000
+      internalID: 1201113108722696171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_70
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 812
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c5add0d400dcebc0800000000000000
+      internalID: -3752395670403832383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_71
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 818
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa28653fafc361830800000000000000
+      internalID: 4041484764133622447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_72
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 813
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18b14d8772f416d30800000000000000
+      internalID: 4422903340004023169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_73
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 738
+        width: 60
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84772eba7bd8f5930800000000000000
+      internalID: 4134178802951681864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_74
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 738
+        width: 63
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 342999f36e2f560e0800000000000000
+      internalID: -2277146965842488765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_75
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 738
+        width: 65
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2914630665be9550800000000000000
+      internalID: 6169567989292341551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_76
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 738
+        width: 57
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75711df91bc334620800000000000000
+      internalID: 2757114130469033815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_77
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 738
+        width: 63
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef50ea6e37e40070800000000000000
+      internalID: 8071830687421849568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_78
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 738
+        width: 62
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7860ae0edf97001b0800000000000000
+      internalID: -5692415797689186681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_79
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 738
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e32e75f2adda8dd80800000000000000
+      internalID: -8225633566783446466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_80
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 742
+        width: 39
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff8669799abad2d0800000000000000
+      internalID: -3253082612492234756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_81
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 738
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6e61952e8ba28960800000000000000
+      internalID: 7602827747958812269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_82
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 662
+        width: 62
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51361a7d64896aab0800000000000000
+      internalID: -4997139306488175851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_83
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 662
+        width: 67
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d570345e667ea640800000000000000
+      internalID: 5093138444833551829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_84
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 662
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a7b9b37d236c44d0800000000000000
+      internalID: -3149032992572590167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_85
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 662
+        width: 67
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4271786f363cdf7d0800000000000000
+      internalID: -2882933352342022364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_86
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 662
+        width: 67
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e4f1c6c3a8c2a80800000000000000
+      internalID: -8490259205383565787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_87
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 662
+        width: 65
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cfec84f059383180800000000000000
+      internalID: -9135488824258007098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_88
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 662
+        width: 65
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1982ed5093729570800000000000000
+      internalID: 8471960912924936476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_89
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 662
+        width: 65
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62afb6f00e2600c20800000000000000
+      internalID: 3170642852139760166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_90
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 662
+        width: 66
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a932232640f92420800000000000000
+      internalID: 2605878043438365095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_91
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 667
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccb64a590c305b0e0800000000000000
+      internalID: -2254891912749880372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_92
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 662
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f95fa0b6000771fa0800000000000000
+      internalID: -5830068045509626465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_93
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 589
+        width: 70
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1b996fdf905b540800000000000000
+      internalID: 5022931945770299861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_94
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 589
+        width: 72
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07ed82e540943aec0800000000000000
+      internalID: -3556918997584126352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_95
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 589
+        width: 90
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be1bbdf68748b74a0800000000000000
+      internalID: -6594531576546348565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_96
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 589
+        width: 65
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ecc509785a599fa0800000000000000
+      internalID: -5793500109601387288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_97
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 589
+        width: 64
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263f4d3275e8ce4a0800000000000000
+      internalID: -6562714052071197854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_98
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 589
+        width: 64
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc3928691e1f4f50800000000000000
+      internalID: 6867741051233844439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_99
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 593
+        width: 39
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d422cdc35f4f000d0800000000000000
+      internalID: -3458495179695316403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_100
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 589
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac69fbeac0d827fb0800000000000000
+      internalID: -4651500379509385526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_101
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 589
+        width: 33
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67293e548fbb95d0800000000000000
+      internalID: -3054637347003357332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_102
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 589
+        width: 34
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 838d8f54a17575000800000000000000
+      internalID: 24584093328529464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_103
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 513
+        width: 62
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d697ddf1e31f7afc0800000000000000
+      internalID: -3483550537622914707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_104
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 513
+        width: 61
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aaffbc55b5253110800000000000000
+      internalID: 1239938733285833378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_105
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 513
+        width: 60
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 472a4b2c6b7728af0800000000000000
+      internalID: -395622190420811148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_106
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 513
+        width: 59
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c29258d584c30d250800000000000000
+      internalID: 5967335787770226988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_107
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 528
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d37c77b96462e110800000000000000
+      internalID: 1288702848594113492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_108
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 513
+        width: 63
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d690b05fd42e3c900800000000000000
+      internalID: 703654791251429741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_109
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 513
+        width: 60
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f248a9f0a834380800000000000000
+      internalID: -8988188631679881378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_110
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 513
+        width: 58
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae4a31fc7db67900800000000000000
+      internalID: 681940737913933486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_111
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 513
+        width: 58
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 383ade7c326655580800000000000000
+      internalID: -8839046389780601981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_112
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 513
+        width: 55
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed29f13b908ae3e60800000000000000
+      internalID: 7943971552341496542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_113
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 513
+        width: 62
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4ced98d516c60f0800000000000000
+      internalID: -1122415152749165322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_114
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 517
+        width: 39
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc045883c367de9c0800000000000000
+      internalID: -3896328101587238707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_115
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 513
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfafec6ecf92da630800000000000000
+      internalID: 3939851415199873789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_116
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 423
+        width: 61
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d625dfb392d850a0800000000000000
+      internalID: -6892527697670101290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_117
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 423
+        width: 60
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c684a1d27e87c0570800000000000000
+      internalID: 8434249136447572076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_118
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 423
+        width: 60
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb900fe54eb3c5b0800000000000000
+      internalID: -5349222724814201933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_119
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 423
+        width: 63
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd447e9b8c90f4230800000000000000
+      internalID: 3625126982773589212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_120
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 423
+        width: 54
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a6dd9ecbe9621720800000000000000
+      internalID: 2815429178564662952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_121
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 423
+        width: 55
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d770e509ccbb8db10800000000000000
+      internalID: 2006560121263359869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_122
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 423
+        width: 52
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ddf3a74b9e2b06d0800000000000000
+      internalID: -3023271480392417831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_123
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 423
+        width: 59
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce0274eea9170ec0800000000000000
+      internalID: -3600881138111738167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_124
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 427
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e49f669985cd46fe0800000000000000
+      internalID: -1196589327884814002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_125
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 423
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4c86d47631176870800000000000000
+      internalID: 8675922132738673743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_126
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 318
+        width: 63
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 521754719210a69e0800000000000000
+      internalID: -1627487039345299163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_127
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 318
+        width: 78
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca7cf6dcd8e94c5c0800000000000000
+      internalID: -4196054620928227412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_128
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 318
+        width: 67
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a68e280d914f013b0800000000000000
+      internalID: -5543662749583480726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_129
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 318
+        width: 62
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91dc6bf4cfb6ea340800000000000000
+      internalID: 4876954177902136601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_130
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 318
+        width: 88
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfc8d9497ab178450800000000000000
+      internalID: 6090867427608726780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_131
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 318
+        width: 88
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f765c8da55482e0800000000000000
+      internalID: -2124478920339849407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_132
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 318
+        width: 58
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13ea40bb289c7570800000000000000
+      internalID: 8465808712958403358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_133
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 318
+        width: 62
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bdac2306c23fad90800000000000000
+      internalID: -7084387862792327755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_134
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 318
+        width: 55
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d1781d814373c40800000000000000
+      internalID: 5491915551800761721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_135
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 318
+        width: 61
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c6f15d0d52a78e0800000000000000
+      internalID: -1695000730892538833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_136
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 318
+        width: 64
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f05e2238a9b17050800000000000000
+      internalID: 5796618327450079476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_137
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 322
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2d7098e5c4b01f80800000000000000
+      internalID: -8137805764555145938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_138
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 318
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6249e75738d9ebaa0800000000000000
+      internalID: -6143299653749271514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_139
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 347
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 334ce6a038b1ee120800000000000000
+      internalID: 2444921897338455091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_140
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 318
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c01349abc65bb00800000000000000
+      internalID: 843700053807795323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_141
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 318
+        width: 38
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3170cd3f1a0a036d0800000000000000
+      internalID: -3012731533269399789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_142
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 318
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 486e956423daeb4d0800000000000000
+      internalID: -3116863460653537660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_143
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 318
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47016edaa2e481830800000000000000
+      internalID: 4042066610778148980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_144
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 249
+        width: 60
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1af5015982207c40800000000000000
+      internalID: 5507940317439326747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_145
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 249
+        width: 60
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee2613bf0885c410800000000000000
+      internalID: 1496752052181020398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_146
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 249
+        width: 58
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a02cbf6636ba9190800000000000000
+      internalID: -7954845446877470552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_147
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 249
+        width: 54
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82946d83a879bbc40800000000000000
+      internalID: 5529179587442264360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_148
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 249
+        width: 60
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e7b155af318c570800000000000000
+      internalID: 8487055463670316591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_149
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 249
+        width: 60
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f215ff84c3f6d2d70800000000000000
+      internalID: 9019987933406384431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_150
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 250
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2b1f7c405f8cb40800000000000000
+      internalID: 5460883949069906623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_151
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 249
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb808d535fcd4970800000000000000
+      internalID: 8740870408753941440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_152
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 174
+        width: 63
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 324f50542d7371140800000000000000
+      internalID: 4690278913170338851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_153
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 174
+        width: 64
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f8271b9e281f16d0800000000000000
+      internalID: -3017666636865394441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_154
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 174
+        width: 63
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6a02f40a7b3bb810800000000000000
+      internalID: 1782083472810183279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_155
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 174
+        width: 63
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5cbc34fd1f855280800000000000000
+      internalID: -9055174116944069539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_156
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 177
+        width: 39
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0304c0bd1dde2f670800000000000000
+      internalID: 8571174526418436144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_157
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 174
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb3d4fa4a5f86560800000000000000
+      internalID: 7307360483073145794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_158
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 313
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca836e9bf8cb22e0800000000000000
+      internalID: -2149403414119609663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_159
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 100
+        width: 110
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4f8f81da03bcce90800000000000000
+      internalID: -7004026461421072563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_160
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 84
+        width: 126
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e18ab01ee05567a0800000000000000
+      internalID: -6384607913314713115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_161
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 158
+        width: 93
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79cd450f3ee20e9d0800000000000000
+      internalID: -2747144216171455337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_162
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 155
+        width: 41
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f2498abe2ac08d0800000000000000
+      internalID: -2878746928767291494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_163
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 120
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01c2fb8f6c0d2af00800000000000000
+      internalID: 1126692409791425552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_164
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 120
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0788aead57b7d440800000000000000
+      internalID: 4960635127562012428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_165
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 120
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f45ed8550b7c1690800000000000000
+      internalID: -7630088405776444176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_166
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 100
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23ca3180d4db10630800000000000000
+      internalID: 3891599691570457650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_167
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 100
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d37b6a843a493c50800000000000000
+      internalID: 6645424314682930132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_168
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 121
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a79f881ffcd29f980800000000000000
+      internalID: -8504716050178705030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_169
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 0
+        width: 247
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0571f414bc28ba990800000000000000
+      internalID: -7373656155403380912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_170
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 84
+        width: 72
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cfb20c853d97dfd0800000000000000
+      internalID: -2317210629951012921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_171
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 84
+        width: 72
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37cdbea4aa749a460800000000000000
+      internalID: 7253407471583878259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_172
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 84
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e70b0f958800e53c0800000000000000
+      internalID: -4369054002878304130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_173
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 84
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 050b79dcc4f7a1970800000000000000
+      internalID: 8726427195827269712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_174
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 84
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd68f97ce421ee640800000000000000
+      internalID: 5111042756677961436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_175
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 85
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89bb0e4c2a64b47b0800000000000000
+      internalID: -5239016076613731432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dedede_176
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 0
+        width: 344
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbdcd4eb386c8bfb0800000000000000
+      internalID: -4631733947614769733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d7aa62c86072b374d8022a868f54c8fd
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      dedede_0: -57216089805617405
+      dedede_1: 7991809250954851192
+      dedede_10: -8175788332785913500
+      dedede_100: -4651500379509385526
+      dedede_101: -3054637347003357332
+      dedede_102: 24584093328529464
+      dedede_103: -3483550537622914707
+      dedede_104: 1239938733285833378
+      dedede_105: -395622190420811148
+      dedede_106: 5967335787770226988
+      dedede_107: 1288702848594113492
+      dedede_108: 703654791251429741
+      dedede_109: -8988188631679881378
+      dedede_11: 2779063418371748596
+      dedede_110: 681940737913933486
+      dedede_111: -8839046389780601981
+      dedede_112: 7943971552341496542
+      dedede_113: -1122415152749165322
+      dedede_114: -3896328101587238707
+      dedede_115: 3939851415199873789
+      dedede_116: -6892527697670101290
+      dedede_117: 8434249136447572076
+      dedede_118: -5349222724814201933
+      dedede_119: 3625126982773589212
+      dedede_12: -7161428741677802730
+      dedede_120: 2815429178564662952
+      dedede_121: 2006560121263359869
+      dedede_122: -3023271480392417831
+      dedede_123: -3600881138111738167
+      dedede_124: -1196589327884814002
+      dedede_125: 8675922132738673743
+      dedede_126: -1627487039345299163
+      dedede_127: -4196054620928227412
+      dedede_128: -5543662749583480726
+      dedede_129: 4876954177902136601
+      dedede_13: 4367984744090461650
+      dedede_130: 6090867427608726780
+      dedede_131: -2124478920339849407
+      dedede_132: 8465808712958403358
+      dedede_133: -7084387862792327755
+      dedede_134: 5491915551800761721
+      dedede_135: -1695000730892538833
+      dedede_136: 5796618327450079476
+      dedede_137: -8137805764555145938
+      dedede_138: -6143299653749271514
+      dedede_139: 2444921897338455091
+      dedede_14: 7888984401635475958
+      dedede_140: 843700053807795323
+      dedede_141: -3012731533269399789
+      dedede_142: -3116863460653537660
+      dedede_143: 4042066610778148980
+      dedede_144: 5507940317439326747
+      dedede_145: 1496752052181020398
+      dedede_146: -7954845446877470552
+      dedede_147: 5529179587442264360
+      dedede_148: 8487055463670316591
+      dedede_149: 9019987933406384431
+      dedede_15: -8415950822842799843
+      dedede_150: 5460883949069906623
+      dedede_151: 8740870408753941440
+      dedede_152: 4690278913170338851
+      dedede_153: -3017666636865394441
+      dedede_154: 1782083472810183279
+      dedede_155: -9055174116944069539
+      dedede_156: 8571174526418436144
+      dedede_157: 7307360483073145794
+      dedede_158: -2149403414119609663
+      dedede_159: -7004026461421072563
+      dedede_16: -7027782321954409760
+      dedede_160: -6384607913314713115
+      dedede_161: -2747144216171455337
+      dedede_162: -2878746928767291494
+      dedede_163: 1126692409791425552
+      dedede_164: 4960635127562012428
+      dedede_165: -7630088405776444176
+      dedede_166: 3891599691570457650
+      dedede_167: 6645424314682930132
+      dedede_168: -8504716050178705030
+      dedede_169: -7373656155403380912
+      dedede_17: 4570741682894610245
+      dedede_170: -2317210629951012921
+      dedede_171: 7253407471583878259
+      dedede_172: -4369054002878304130
+      dedede_173: 8726427195827269712
+      dedede_174: 5111042756677961436
+      dedede_175: -5239016076613731432
+      dedede_176: -4631733947614769733
+      dedede_18: -5922427986068971576
+      dedede_19: 3181491179298290378
+      dedede_2: -5649217318383626360
+      dedede_20: 1862219209636171489
+      dedede_21: -8610799600048480202
+      dedede_22: -4361180216169585004
+      dedede_23: -1328753360728286801
+      dedede_24: -3489098999903725847
+      dedede_25: -5498049521022500332
+      dedede_26: -3506178277973552523
+      dedede_27: -8528435889655529898
+      dedede_28: -8146766446344131254
+      dedede_29: -5502098748313309240
+      dedede_3: -4267257114322841008
+      dedede_30: 3582016493206507905
+      dedede_31: -5779123085905918367
+      dedede_32: 6190143857094650545
+      dedede_33: 3040855776363167199
+      dedede_34: 7337374335168739802
+      dedede_35: -9222405674532172257
+      dedede_36: 1894980969951443208
+      dedede_37: -7387053993811256414
+      dedede_38: 4350828924273030897
+      dedede_39: -2339211740973725281
+      dedede_4: -7039342643555643641
+      dedede_40: -2903284025766127935
+      dedede_41: 1860991038581897302
+      dedede_42: 3343711005065602575
+      dedede_43: -6619133416971966723
+      dedede_44: 1871118949455805612
+      dedede_45: 8902351551895450656
+      dedede_46: -7085186411559073501
+      dedede_47: 2607205702931719212
+      dedede_48: 3488949227067818987
+      dedede_49: 5191961087482615529
+      dedede_5: 6612274184725399034
+      dedede_50: 412389354269894532
+      dedede_51: 4120258945687188088
+      dedede_52: -6409606044364864591
+      dedede_53: -2917722398328942552
+      dedede_54: 7173277231513409662
+      dedede_55: 9017299250628780724
+      dedede_56: -8635744443291406501
+      dedede_57: 8768956380156680838
+      dedede_58: 1295649830930495094
+      dedede_59: -6237464934028197672
+      dedede_6: -4510882484587495168
+      dedede_60: -5499879755493217647
+      dedede_61: 725800786078703881
+      dedede_62: -2877962849526626902
+      dedede_63: 1659729614164567760
+      dedede_64: -6640025951162054295
+      dedede_65: -3007132154400364054
+      dedede_66: -1348999732693218255
+      dedede_67: -3038498615896596479
+      dedede_68: -3870929743992957306
+      dedede_69: 1201113108722696171
+      dedede_7: -5297506548811542320
+      dedede_70: -3752395670403832383
+      dedede_71: 4041484764133622447
+      dedede_72: 4422903340004023169
+      dedede_73: 4134178802951681864
+      dedede_74: -2277146965842488765
+      dedede_75: 6169567989292341551
+      dedede_76: 2757114130469033815
+      dedede_77: 8071830687421849568
+      dedede_78: -5692415797689186681
+      dedede_79: -8225633566783446466
+      dedede_8: -7360152807648520750
+      dedede_80: -3253082612492234756
+      dedede_81: 7602827747958812269
+      dedede_82: -4997139306488175851
+      dedede_83: 5093138444833551829
+      dedede_84: -3149032992572590167
+      dedede_85: -2882933352342022364
+      dedede_86: -8490259205383565787
+      dedede_87: -9135488824258007098
+      dedede_88: 8471960912924936476
+      dedede_89: 3170642852139760166
+      dedede_9: -5842997767334759328
+      dedede_90: 2605878043438365095
+      dedede_91: -2254891912749880372
+      dedede_92: -5830068045509626465
+      dedede_93: 5022931945770299861
+      dedede_94: -3556918997584126352
+      dedede_95: -6594531576546348565
+      dedede_96: -5793500109601387288
+      dedede_97: -6562714052071197854
+      dedede_98: 6867741051233844439
+      dedede_99: -3458495179695316403
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

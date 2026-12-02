@@ -1,0 +1,4108 @@
+fileFormatVersion: 2
+guid: fb856869fd63b7c42af056f1f8467e54
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2969966301867440071
+    second: kirby sprites_0
+  - first:
+      213: 1119003847340330142
+    second: kirby sprites_1
+  - first:
+      213: 5138365481199869853
+    second: kirby sprites_2
+  - first:
+      213: -6027872099890415465
+    second: kirby sprites_3
+  - first:
+      213: -6681284157560092727
+    second: kirby sprites_4
+  - first:
+      213: 8116084701800784822
+    second: kirby sprites_5
+  - first:
+      213: 7791972950638997511
+    second: kirby sprites_6
+  - first:
+      213: -6905881832598831934
+    second: kirby sprites_7
+  - first:
+      213: 8552736197686401023
+    second: kirby sprites_8
+  - first:
+      213: -8094772347313768254
+    second: kirby sprites_9
+  - first:
+      213: 6689983678900449291
+    second: kirby sprites_10
+  - first:
+      213: -515657049398450567
+    second: kirby sprites_11
+  - first:
+      213: -1812826044217652488
+    second: kirby sprites_12
+  - first:
+      213: 474375080597454008
+    second: kirby sprites_13
+  - first:
+      213: 8691826927447441966
+    second: kirby sprites_14
+  - first:
+      213: 1444017630882184749
+    second: kirby sprites_15
+  - first:
+      213: -1109971352761280774
+    second: kirby sprites_16
+  - first:
+      213: -1804106958339018418
+    second: kirby sprites_17
+  - first:
+      213: 2823995884149019998
+    second: kirby sprites_18
+  - first:
+      213: 4357726765193401387
+    second: kirby sprites_19
+  - first:
+      213: -2501117456423980906
+    second: kirby sprites_20
+  - first:
+      213: 4797851891815928674
+    second: kirby sprites_21
+  - first:
+      213: -1773002143808144957
+    second: kirby sprites_22
+  - first:
+      213: -8654171444403554364
+    second: kirby sprites_23
+  - first:
+      213: -4927353384527225647
+    second: kirby sprites_24
+  - first:
+      213: 305529616513063760
+    second: kirby sprites_25
+  - first:
+      213: 872279760543999585
+    second: kirby sprites_26
+  - first:
+      213: -2452860113701142076
+    second: kirby sprites_27
+  - first:
+      213: 2787445240637006223
+    second: kirby sprites_28
+  - first:
+      213: 1740070392137807713
+    second: kirby sprites_29
+  - first:
+      213: -1165917670758117236
+    second: kirby sprites_30
+  - first:
+      213: 1370522363473213658
+    second: kirby sprites_31
+  - first:
+      213: -4836488744031209100
+    second: kirby sprites_32
+  - first:
+      213: 5109559286673078537
+    second: kirby sprites_33
+  - first:
+      213: -1794489908200701689
+    second: kirby sprites_34
+  - first:
+      213: -1854610514983209293
+    second: kirby sprites_35
+  - first:
+      213: 4930723534243052063
+    second: kirby sprites_36
+  - first:
+      213: 8465487917726300060
+    second: kirby sprites_37
+  - first:
+      213: 6599161816480891913
+    second: kirby sprites_38
+  - first:
+      213: -7552753233864157033
+    second: kirby sprites_39
+  - first:
+      213: -1452721490469881900
+    second: kirby sprites_40
+  - first:
+      213: -8813679749738872683
+    second: kirby sprites_41
+  - first:
+      213: -7521283886441649782
+    second: kirby sprites_42
+  - first:
+      213: 1221034688277895929
+    second: kirby sprites_43
+  - first:
+      213: -6766733289177404225
+    second: kirby sprites_44
+  - first:
+      213: 8168061028588849217
+    second: kirby sprites_45
+  - first:
+      213: -2464453002159809370
+    second: kirby sprites_46
+  - first:
+      213: -7526571507188928157
+    second: kirby sprites_47
+  - first:
+      213: -2395961195852575965
+    second: kirby sprites_48
+  - first:
+      213: -6481814541413876155
+    second: kirby sprites_49
+  - first:
+      213: 9191285871733837067
+    second: kirby sprites_50
+  - first:
+      213: 2811464312726299459
+    second: kirby sprites_51
+  - first:
+      213: -2020329473043950007
+    second: kirby sprites_52
+  - first:
+      213: 5913402465147167763
+    second: kirby sprites_53
+  - first:
+      213: 2300158587909999266
+    second: kirby sprites_54
+  - first:
+      213: 5843955255864405456
+    second: kirby sprites_55
+  - first:
+      213: 5285827799115318723
+    second: kirby sprites_56
+  - first:
+      213: -7851443144440710310
+    second: kirby sprites_57
+  - first:
+      213: -8972136968046013700
+    second: kirby sprites_58
+  - first:
+      213: 2189075611340198797
+    second: kirby sprites_59
+  - first:
+      213: 3209050550409592948
+    second: kirby sprites_60
+  - first:
+      213: -8859166171406955997
+    second: kirby sprites_61
+  - first:
+      213: -1638960189968815640
+    second: kirby sprites_62
+  - first:
+      213: -7425909495804446943
+    second: kirby sprites_63
+  - first:
+      213: 3681264908555688095
+    second: kirby sprites_64
+  - first:
+      213: -647888327829768958
+    second: kirby sprites_65
+  - first:
+      213: 1010221179456368329
+    second: kirby sprites_66
+  - first:
+      213: 1643986002009238399
+    second: kirby sprites_67
+  - first:
+      213: -2005819844658025791
+    second: kirby sprites_68
+  - first:
+      213: 7046473648670219434
+    second: kirby sprites_69
+  - first:
+      213: -1258771937917829824
+    second: kirby sprites_70
+  - first:
+      213: -3640666437466995794
+    second: kirby sprites_71
+  - first:
+      213: 8249500941651838747
+    second: kirby sprites_72
+  - first:
+      213: -828503991906428404
+    second: kirby sprites_73
+  - first:
+      213: -2909463013928020600
+    second: kirby sprites_74
+  - first:
+      213: -4119883773136708701
+    second: kirby sprites_75
+  - first:
+      213: -9175239944733509718
+    second: kirby sprites_76
+  - first:
+      213: 1154460830847367196
+    second: kirby sprites_77
+  - first:
+      213: -4320418911178302278
+    second: kirby sprites_78
+  - first:
+      213: -4404617088329114448
+    second: kirby sprites_79
+  - first:
+      213: 6459054905813369375
+    second: kirby sprites_80
+  - first:
+      213: -6455761937745467031
+    second: kirby sprites_81
+  - first:
+      213: 7680997370395679565
+    second: kirby sprites_82
+  - first:
+      213: -8551777904452049237
+    second: kirby sprites_83
+  - first:
+      213: -1116922439751989992
+    second: kirby sprites_84
+  - first:
+      213: -5353197377194522604
+    second: kirby sprites_85
+  - first:
+      213: 3650425953466770318
+    second: kirby sprites_86
+  - first:
+      213: 623978347986111648
+    second: kirby sprites_87
+  - first:
+      213: 1729826664822221568
+    second: kirby sprites_88
+  - first:
+      213: -3745968464476578474
+    second: kirby sprites_89
+  - first:
+      213: 8302959343717593120
+    second: kirby sprites_90
+  - first:
+      213: 6520461457127360220
+    second: kirby sprites_91
+  - first:
+      213: -6064512174091319072
+    second: kirby sprites_92
+  - first:
+      213: -6452408442867037282
+    second: kirby sprites_93
+  - first:
+      213: -9200248887682299571
+    second: kirby sprites_94
+  - first:
+      213: -2624910933569210075
+    second: kirby sprites_95
+  - first:
+      213: 158761859857911730
+    second: kirby sprites_96
+  - first:
+      213: 5109361094274587080
+    second: kirby sprites_97
+  - first:
+      213: 1608781565160667926
+    second: kirby sprites_98
+  - first:
+      213: 1405431748001850638
+    second: kirby sprites_99
+  - first:
+      213: -5312109293444360120
+    second: kirby sprites_100
+  - first:
+      213: 6239244293926613891
+    second: kirby sprites_101
+  - first:
+      213: -4086197201170846725
+    second: kirby sprites_102
+  - first:
+      213: -3755515263955626700
+    second: kirby sprites_103
+  - first:
+      213: -4899329674979372860
+    second: kirby sprites_104
+  - first:
+      213: 4818973481620143237
+    second: kirby sprites_105
+  - first:
+      213: 5750034288661283604
+    second: kirby sprites_106
+  - first:
+      213: -1163952771374429289
+    second: kirby sprites_107
+  - first:
+      213: -1094737368442077043
+    second: kirby sprites_108
+  - first:
+      213: 6368623394237504086
+    second: kirby sprites_109
+  - first:
+      213: 682790778435568660
+    second: kirby sprites_110
+  - first:
+      213: -6292220787713584732
+    second: kirby sprites_111
+  - first:
+      213: -7788403866573610064
+    second: kirby sprites_112
+  - first:
+      213: -7796545280357076763
+    second: kirby sprites_113
+  - first:
+      213: 4756872652312097337
+    second: kirby sprites_114
+  - first:
+      213: -520150559755028939
+    second: kirby sprites_115
+  - first:
+      213: -2465789024026137182
+    second: kirby sprites_116
+  - first:
+      213: -7489998273706721515
+    second: kirby sprites_117
+  - first:
+      213: -8534613091217864132
+    second: kirby sprites_118
+  - first:
+      213: 2724514564644730294
+    second: kirby sprites_119
+  - first:
+      213: 8162204449520255424
+    second: kirby sprites_120
+  - first:
+      213: -6467606041424318499
+    second: kirby sprites_121
+  - first:
+      213: 2640521704185976372
+    second: kirby sprites_122
+  - first:
+      213: 2000749659010987106
+    second: kirby sprites_123
+  - first:
+      213: -9095866708373464115
+    second: kirby sprites_124
+  - first:
+      213: 2334006461350090290
+    second: kirby sprites_125
+  - first:
+      213: 2051874943885507388
+    second: kirby sprites_126
+  - first:
+      213: -936931294118413719
+    second: kirby sprites_127
+  - first:
+      213: 3571905135044006343
+    second: kirby sprites_128
+  - first:
+      213: -5610950790872316074
+    second: kirby sprites_129
+  - first:
+      213: -3156719261511168870
+    second: kirby sprites_130
+  - first:
+      213: -1341812701397697010
+    second: kirby sprites_131
+  - first:
+      213: -6530493640438986500
+    second: kirby sprites_132
+  - first:
+      213: 4853488411897527153
+    second: kirby sprites_133
+  - first:
+      213: 6140884564908850411
+    second: kirby sprites_134
+  - first:
+      213: 3381283049929191202
+    second: kirby sprites_135
+  - first:
+      213: -6175942540498802759
+    second: kirby sprites_136
+  - first:
+      213: -7722485192295079784
+    second: kirby sprites_137
+  - first:
+      213: -3510184432165385735
+    second: kirby sprites_138
+  - first:
+      213: 6519861455545769323
+    second: kirby sprites_139
+  - first:
+      213: 7236460234385297630
+    second: kirby sprites_140
+  - first:
+      213: 8875000962165309504
+    second: kirby sprites_141
+  - first:
+      213: 6513942372971890377
+    second: kirby sprites_142
+  - first:
+      213: -7289629799846544
+    second: kirby sprites_143
+  - first:
+      213: -3889915922589695202
+    second: kirby sprites_144
+  - first:
+      213: 6183099959789834706
+    second: kirby sprites_145
+  - first:
+      213: 5046487096373404534
+    second: kirby sprites_146
+  - first:
+      213: -3378083349708502748
+    second: kirby sprites_147
+  - first:
+      213: 5780977740287702513
+    second: kirby sprites_148
+  - first:
+      213: -6622728606234726747
+    second: kirby sprites_149
+  - first:
+      213: 2669049369288830294
+    second: kirby sprites_150
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 1
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: tvOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: kirby sprites_0
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 858
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9388f4e426f88c6d0800000000000000
+      internalID: -2969966301867440071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_1
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 857
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c04070210878f00800000000000000
+      internalID: 1119003847340330142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_2
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 857
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9f1c015e242f4740800000000000000
+      internalID: 5138365481199869853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_3
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 857
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7983b8e1342b85ca0800000000000000
+      internalID: -6027872099890415465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_4
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 857
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c78f29257f4743a0800000000000000
+      internalID: -6681284157560092727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_5
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 857
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b361d1190022a070800000000000000
+      internalID: 8116084701800784822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_6
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 828
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7003a4e6d16a22c60800000000000000
+      internalID: 7791972950638997511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_7
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 828
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc7f1bef016920a0800000000000000
+      internalID: -6905881832598831934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_8
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 829
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff719b8e14c61b670800000000000000
+      internalID: 8552736197686401023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_9
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 828
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c835b4207799af80800000000000000
+      internalID: -8094772347313768254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_10
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 799
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b00b50ef5b897dc50800000000000000
+      internalID: 6689983678900449291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_11
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 799
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 976eda845a408d8f0800000000000000
+      internalID: -515657049398450567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_12
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 799
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa84da415c87d6e0800000000000000
+      internalID: -1812826044217652488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_13
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 799
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bcfe495f91559600800000000000000
+      internalID: 474375080597454008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_14
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 799
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e220eab0a829f9870800000000000000
+      internalID: 8691826927447441966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_15
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 799
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2e3222726e2a0410800000000000000
+      internalID: 1444017630882184749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_16
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 769
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af6ddcf7fe69890f0800000000000000
+      internalID: -1109971352761280774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_17
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 769
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e41746ba74686f6e0800000000000000
+      internalID: -1804106958339018418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_18
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 769
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e551ed16b49d03720800000000000000
+      internalID: 2823995884149019998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_19
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 769
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b24909b9761c97c30800000000000000
+      internalID: 4357726765193401387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_20
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 769
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 690f154ccee3a4dd0800000000000000
+      internalID: -2501117456423980906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_21
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 769
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263df9020e4659240800000000000000
+      internalID: 4797851891815928674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_22
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 769
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c93f48a1f70567e0800000000000000
+      internalID: -1773002143808144957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_23
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 769
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c73ffe4ce436e780800000000000000
+      internalID: -8654171444403554364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_24
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 741
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc9f68f3368e9bb0800000000000000
+      internalID: -4927353384527225647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_25
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 741
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b5f9441957d3400800000000000000
+      internalID: 305529616513063760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_26
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 741
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 166ecf712d5fa1c00800000000000000
+      internalID: 872279760543999585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_27
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 741
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c18e1fe8b0b5fdd0800000000000000
+      internalID: -2452860113701142076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_28
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 713
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f81a5078daefea620800000000000000
+      internalID: 2787445240637006223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_29
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 713
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1677c876dc8f52810800000000000000
+      internalID: 1740070392137807713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_30
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 713
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c809c154e04d1dfe0800000000000000
+      internalID: -1165917670758117236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_31
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 713
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad8bc8704d2150310800000000000000
+      internalID: 1370522363473213658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_32
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 686
+        width: 33
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47938d3bc1751ecb0800000000000000
+      internalID: -4836488744031209100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_33
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 686
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90972f0891dc8e640800000000000000
+      internalID: 5109559286673078537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_34
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 686
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7018ca4afe0b817e0800000000000000
+      internalID: -1794489908200701689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_35
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 686
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b6b8b110991346e0800000000000000
+      internalID: -1854610514983209293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_36
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 686
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1a37382ee27d6440800000000000000
+      internalID: 4930723534243052063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_37
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 686
+        width: 33
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c97ff6ab8647b7570800000000000000
+      internalID: 8465487917726300060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_38
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 652
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9044aae45bee49b50800000000000000
+      internalID: 6599161816480891913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_39
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 652
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 798185333fa3f2790800000000000000
+      internalID: -7552753233864157033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_40
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 652
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d777f25085e6dbe0800000000000000
+      internalID: -1452721490469881900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_41
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 652
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 590c2c8e6f48fa580800000000000000
+      internalID: -8813679749738872683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_42
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 652
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a89a6cd97280f9790800000000000000
+      internalID: -7521283886441649782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_43
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 652
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fadb35649cf1f010800000000000000
+      internalID: 1221034688277895929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_44
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 617
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbc25c8dcebb712a0800000000000000
+      internalID: -6766733289177404225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_45
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 617
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14800c0ba38ca5170800000000000000
+      internalID: 8168061028588849217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_46
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 617
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac9e904d018ccdd0800000000000000
+      internalID: -2464453002159809370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_47
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 617
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3617d69771f3c8790800000000000000
+      internalID: -7526571507188928157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_48
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 617
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b46999cf5dfbed0800000000000000
+      internalID: -2395961195852575965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_49
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 617
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54e70174408fb06a0800000000000000
+      internalID: -6481814541413876155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_50
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 583
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0d03c58dc10e8f70800000000000000
+      internalID: 9191285871733837067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_51
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 582
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3432dba85e3540720800000000000000
+      internalID: 2811464312726299459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_52
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 583
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94696f56c0956f3e0800000000000000
+      internalID: -2020329473043950007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_53
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 583
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31424052630a01250800000000000000
+      internalID: 5913402465147167763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_54
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 582
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aa80778c0ecbef10800000000000000
+      internalID: 2300158587909999266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_55
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 583
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd2315b756e91150800000000000000
+      internalID: 5843955255864405456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_56
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 543
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c54726b0680b5940800000000000000
+      internalID: 5285827799115318723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_57
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 543
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b7f611f021a0390800000000000000
+      internalID: -7851443144440710310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_58
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 543
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf29777c6f09c7380800000000000000
+      internalID: -8972136968046013700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_59
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 543
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8357689ba8216e10800000000000000
+      internalID: 2189075611340198797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_60
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 543
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4708f6b2976d88c20800000000000000
+      internalID: 3209050550409592948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_61
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 543
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32a81231e4bed0580800000000000000
+      internalID: -8859166171406955997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_62
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 543
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9e6eb046e3149e0800000000000000
+      internalID: -1638960189968815640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_63
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 543
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 127306068aed1f890800000000000000
+      internalID: -7425909495804446943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_64
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 543
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f98929e1eea761330800000000000000
+      internalID: 3681264908555688095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_65
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 543
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205b59d9ffc3207f0800000000000000
+      internalID: -647888327829768958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_66
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 508
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cea2127fc6050e00800000000000000
+      internalID: 1010221179456368329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_67
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 508
+        width: 41
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7ba9710f8c90d610800000000000000
+      internalID: 1643986002009238399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_68
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 477
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1caaab38a75e924e0800000000000000
+      internalID: -2005819844658025791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_69
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 480
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac932c137a1ac160800000000000000
+      internalID: 7046473648670219434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_70
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 478
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d7d2b7791f78ee0800000000000000
+      internalID: -1258771937917829824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_71
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 448
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea3c7190a21c97dc0800000000000000
+      internalID: -3640666437466995794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_72
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 448
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b178861166d1c7270800000000000000
+      internalID: 8249500941651838747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_73
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 421
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a9c6b42009084f0800000000000000
+      internalID: -828503991906428404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_74
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 419
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 885dea7cdc28f97d0800000000000000
+      internalID: -2909463013928020600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_75
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 420
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab5a42598b33d6c0800000000000000
+      internalID: -4119883773136708701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_76
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 390
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa73f2df1effaa080800000000000000
+      internalID: -9175239944733509718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_77
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 390
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1872c15208750010800000000000000
+      internalID: 1154460830847367196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_78
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 390
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abc565e04e9ca04c0800000000000000
+      internalID: -4320418911178302278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_79
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 390
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc17864818afd2c0800000000000000
+      internalID: -4404617088329114448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_80
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 390
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1200cd173c23a950800000000000000
+      internalID: 6459054905813369375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_81
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 390
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 969a132c8b68866a0800000000000000
+      internalID: -6455761937745467031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_82
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 390
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4bd427a962689a60800000000000000
+      internalID: 7680997370395679565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_83
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 390
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba6e91f1e4bf15980800000000000000
+      internalID: -8551777904452049237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_84
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 363
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8158be075f4ef70f0800000000000000
+      internalID: -1116922439751989992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_85
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 363
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41884cf095f95b5b0800000000000000
+      internalID: -5353197377194522604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_86
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 363
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83e04b501be8a230800000000000000
+      internalID: 3650425953466770318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_87
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 363
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ac4f336001d8a800800000000000000
+      internalID: 623978347986111648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_88
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 363
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b2ab7cf24910810800000000000000
+      internalID: 1729826664822221568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_89
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 363
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65dde0f4785a30cc0800000000000000
+      internalID: -3745968464476578474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_90
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 363
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0203cca38890a3370800000000000000
+      internalID: 8302959343717593120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_91
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 363
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd6c3bbf5255d7a50800000000000000
+      internalID: 6520461457127360220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_92
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 328
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e8414f0f4686dba0800000000000000
+      internalID: -6064512174091319072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_93
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 328
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9bcd2125b07476a0800000000000000
+      internalID: -6452408442867037282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_94
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 328
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d498384b166225080800000000000000
+      internalID: -9200248887682299571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_95
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 328
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 529719dc961729bd0800000000000000
+      internalID: -2624910933569210075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_96
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 300
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf06b40219043200800000000000000
+      internalID: 158761859857911730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_97
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 300
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c9107d38d818e640800000000000000
+      internalID: 5109361094274587080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_98
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 300
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61b39905f4a835610800000000000000
+      internalID: 1608781565160667926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_99
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 300
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05e4bf7ab8118310800000000000000
+      internalID: 1405431748001850638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_100
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 273
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848923c0eb89746b0800000000000000
+      internalID: -5312109293444360120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_101
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 273
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 383f06ed0af369650800000000000000
+      internalID: 6239244293926613891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_102
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 273
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfb240e8b49ea47c0800000000000000
+      internalID: -4086197201170846725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_103
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 273
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4351e57d3cab1ebc0800000000000000
+      internalID: -3755515263955626700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_104
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 273
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c0135d4e95120cb0800000000000000
+      internalID: -4899329674979372860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_105
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 273
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58cfef979de60e240800000000000000
+      internalID: 4818973481620143237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_106
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 273
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 413c8f578b93ccf40800000000000000
+      internalID: 5750034288661283604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_107
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 245
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b45ee0f1fc8dfe0800000000000000
+      internalID: -1163952771374429289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_108
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 245
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d800aafd926bec0f0800000000000000
+      internalID: -1094737368442077043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_109
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 245
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ad4c11c35e16850800000000000000
+      internalID: 6368623394237504086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_110
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 245
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414809c6892c97900800000000000000
+      internalID: 682790778435568660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_111
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 245
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a1d00cf78a8da8a0800000000000000
+      internalID: -6292220787713584732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_112
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 245
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3e995b2f70ae390800000000000000
+      internalID: -7788403866573610064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_113
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 245
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e07119106b1dc390800000000000000
+      internalID: -7796545280357076763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_114
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 245
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93235da697ec30240800000000000000
+      internalID: 4756872652312097337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_115
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 245
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 536b41062dd08c8f0800000000000000
+      internalID: -520150559755028939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_116
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 245
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad6ddb62f1c7cdd0800000000000000
+      internalID: -2465789024026137182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_117
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 212
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51ffb67f04e2e0890800000000000000
+      internalID: -7489998273706721515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_118
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 212
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3a8f82ac96fe8980800000000000000
+      internalID: -8534613091217864132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_119
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 212
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b5f60bbf8b6fc520800000000000000
+      internalID: 2724514564644730294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_120
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 212
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c184cd93b9f54170800000000000000
+      internalID: 8162204449520255424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_121
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 212
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddfabb972927e36a0800000000000000
+      internalID: -6467606041424318499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_122
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 212
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 436d6b7ff7405a420800000000000000
+      internalID: 2640521704185976372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_123
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 139
+        width: 39
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26475d5e63714cb10800000000000000
+      internalID: 2000749659010987106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_124
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 183
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcb1913bb6df4c180800000000000000
+      internalID: -9095866708373464115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_125
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 183
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2361d30b28e046020800000000000000
+      internalID: 2334006461350090290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_126
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 183
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3bf1d1e369b97c10800000000000000
+      internalID: 2051874943885507388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_127
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 139
+        width: 39
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96aff1bb3f95ff2f0800000000000000
+      internalID: -936931294118413719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_128
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 183
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c111b9abc4f19130800000000000000
+      internalID: 3571905135044006343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_129
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 139
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657cbd9dbf5e122b0800000000000000
+      internalID: -5610950790872316074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_130
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 139
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c4ef18e841134d0800000000000000
+      internalID: -3156719261511168870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_131
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 106
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0e3512157ce06de0800000000000000
+      internalID: -1341812701397697010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_132
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 106
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf8cfa152a60f55a0800000000000000
+      internalID: -6530493640438986500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_133
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 106
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17b70a8eefd0b5340800000000000000
+      internalID: 4853488411897527153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_134
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 106
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec321ad9fdc83550800000000000000
+      internalID: 6140884564908850411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_135
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 106
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22f2414e40bbcee20800000000000000
+      internalID: 3381283049929191202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_136
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 106
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b768502bf4aa4aa0800000000000000
+      internalID: -6175942540498802759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_137
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 106
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 890a90212a834d490800000000000000
+      internalID: -7722485192295079784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_138
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 106
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f90da05bd1594fc0800000000000000
+      internalID: -3510184432165385735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_139
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 62
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6d119a33733b7a50800000000000000
+      internalID: 6519861455545769323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_140
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 62
+        width: 36
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed096c52e321d6460800000000000000
+      internalID: 7236460234385297630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_141
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 62
+        width: 24
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0400d137a565a2b70800000000000000
+      internalID: 8875000962165309504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_142
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 62
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c6ca5c631c266a50800000000000000
+      internalID: 6513942372971890377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_143
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 62
+        width: 38
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d6c3dce1a16eff0800000000000000
+      internalID: -7289629799846544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_144
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 3
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13c7ebf31e340ac0800000000000000
+      internalID: -3889915922589695202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_145
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 3
+        width: 23
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d1510a67a8cec550800000000000000
+      internalID: 6183099959789834706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_146
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 3
+        width: 36
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673ede6d649b80640800000000000000
+      internalID: 5046487096373404534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_147
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 3
+        width: 32
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42986fe5713ae11d0800000000000000
+      internalID: -3378083349708502748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_148
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 3
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5f94830a82a3050800000000000000
+      internalID: 5780977740287702513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_149
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 3
+        width: 37
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aeaf8ddb675714a0800000000000000
+      internalID: -6622728606234726747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kirby sprites_150
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 3
+        width: 29
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65de078924e5a0520800000000000000
+      internalID: 2669049369288830294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ce4f04da78acc5f4ebb16884446540d1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      kirby sprites_0: -2969966301867440071
+      kirby sprites_1: 1119003847340330142
+      kirby sprites_10: 6689983678900449291
+      kirby sprites_100: -5312109293444360120
+      kirby sprites_101: 6239244293926613891
+      kirby sprites_102: -4086197201170846725
+      kirby sprites_103: -3755515263955626700
+      kirby sprites_104: -4899329674979372860
+      kirby sprites_105: 4818973481620143237
+      kirby sprites_106: 5750034288661283604
+      kirby sprites_107: -1163952771374429289
+      kirby sprites_108: -1094737368442077043
+      kirby sprites_109: 6368623394237504086
+      kirby sprites_11: -515657049398450567
+      kirby sprites_110: 682790778435568660
+      kirby sprites_111: -6292220787713584732
+      kirby sprites_112: -7788403866573610064
+      kirby sprites_113: -7796545280357076763
+      kirby sprites_114: 4756872652312097337
+      kirby sprites_115: -520150559755028939
+      kirby sprites_116: -2465789024026137182
+      kirby sprites_117: -7489998273706721515
+      kirby sprites_118: -8534613091217864132
+      kirby sprites_119: 2724514564644730294
+      kirby sprites_12: -1812826044217652488
+      kirby sprites_120: 8162204449520255424
+      kirby sprites_121: -6467606041424318499
+      kirby sprites_122: 2640521704185976372
+      kirby sprites_123: 2000749659010987106
+      kirby sprites_124: -9095866708373464115
+      kirby sprites_125: 2334006461350090290
+      kirby sprites_126: 2051874943885507388
+      kirby sprites_127: -936931294118413719
+      kirby sprites_128: 3571905135044006343
+      kirby sprites_129: -5610950790872316074
+      kirby sprites_13: 474375080597454008
+      kirby sprites_130: -3156719261511168870
+      kirby sprites_131: -1341812701397697010
+      kirby sprites_132: -6530493640438986500
+      kirby sprites_133: 4853488411897527153
+      kirby sprites_134: 6140884564908850411
+      kirby sprites_135: 3381283049929191202
+      kirby sprites_136: -6175942540498802759
+      kirby sprites_137: -7722485192295079784
+      kirby sprites_138: -3510184432165385735
+      kirby sprites_139: 6519861455545769323
+      kirby sprites_14: 8691826927447441966
+      kirby sprites_140: 7236460234385297630
+      kirby sprites_141: 8875000962165309504
+      kirby sprites_142: 6513942372971890377
+      kirby sprites_143: -7289629799846544
+      kirby sprites_144: -3889915922589695202
+      kirby sprites_145: 6183099959789834706
+      kirby sprites_146: 5046487096373404534
+      kirby sprites_147: -3378083349708502748
+      kirby sprites_148: 5780977740287702513
+      kirby sprites_149: -6622728606234726747
+      kirby sprites_15: 1444017630882184749
+      kirby sprites_150: 2669049369288830294
+      kirby sprites_16: -1109971352761280774
+      kirby sprites_17: -1804106958339018418
+      kirby sprites_18: 2823995884149019998
+      kirby sprites_19: 4357726765193401387
+      kirby sprites_2: 5138365481199869853
+      kirby sprites_20: -2501117456423980906
+      kirby sprites_21: 4797851891815928674
+      kirby sprites_22: -1773002143808144957
+      kirby sprites_23: -8654171444403554364
+      kirby sprites_24: -4927353384527225647
+      kirby sprites_25: 305529616513063760
+      kirby sprites_26: 872279760543999585
+      kirby sprites_27: -2452860113701142076
+      kirby sprites_28: 2787445240637006223
+      kirby sprites_29: 1740070392137807713
+      kirby sprites_3: -6027872099890415465
+      kirby sprites_30: -1165917670758117236
+      kirby sprites_31: 1370522363473213658
+      kirby sprites_32: -4836488744031209100
+      kirby sprites_33: 5109559286673078537
+      kirby sprites_34: -1794489908200701689
+      kirby sprites_35: -1854610514983209293
+      kirby sprites_36: 4930723534243052063
+      kirby sprites_37: 8465487917726300060
+      kirby sprites_38: 6599161816480891913
+      kirby sprites_39: -7552753233864157033
+      kirby sprites_4: -6681284157560092727
+      kirby sprites_40: -1452721490469881900
+      kirby sprites_41: -8813679749738872683
+      kirby sprites_42: -7521283886441649782
+      kirby sprites_43: 1221034688277895929
+      kirby sprites_44: -6766733289177404225
+      kirby sprites_45: 8168061028588849217
+      kirby sprites_46: -2464453002159809370
+      kirby sprites_47: -7526571507188928157
+      kirby sprites_48: -2395961195852575965
+      kirby sprites_49: -6481814541413876155
+      kirby sprites_5: 8116084701800784822
+      kirby sprites_50: 9191285871733837067
+      kirby sprites_51: 2811464312726299459
+      kirby sprites_52: -2020329473043950007
+      kirby sprites_53: 5913402465147167763
+      kirby sprites_54: 2300158587909999266
+      kirby sprites_55: 5843955255864405456
+      kirby sprites_56: 5285827799115318723
+      kirby sprites_57: -7851443144440710310
+      kirby sprites_58: -8972136968046013700
+      kirby sprites_59: 2189075611340198797
+      kirby sprites_6: 7791972950638997511
+      kirby sprites_60: 3209050550409592948
+      kirby sprites_61: -8859166171406955997
+      kirby sprites_62: -1638960189968815640
+      kirby sprites_63: -7425909495804446943
+      kirby sprites_64: 3681264908555688095
+      kirby sprites_65: -647888327829768958
+      kirby sprites_66: 1010221179456368329
+      kirby sprites_67: 1643986002009238399
+      kirby sprites_68: -2005819844658025791
+      kirby sprites_69: 7046473648670219434
+      kirby sprites_7: -6905881832598831934
+      kirby sprites_70: -1258771937917829824
+      kirby sprites_71: -3640666437466995794
+      kirby sprites_72: 8249500941651838747
+      kirby sprites_73: -828503991906428404
+      kirby sprites_74: -2909463013928020600
+      kirby sprites_75: -4119883773136708701
+      kirby sprites_76: -9175239944733509718
+      kirby sprites_77: 1154460830847367196
+      kirby sprites_78: -4320418911178302278
+      kirby sprites_79: -4404617088329114448
+      kirby sprites_8: 8552736197686401023
+      kirby sprites_80: 6459054905813369375
+      kirby sprites_81: -6455761937745467031
+      kirby sprites_82: 7680997370395679565
+      kirby sprites_83: -8551777904452049237
+      kirby sprites_84: -1116922439751989992
+      kirby sprites_85: -5353197377194522604
+      kirby sprites_86: 3650425953466770318
+      kirby sprites_87: 623978347986111648
+      kirby sprites_88: 1729826664822221568
+      kirby sprites_89: -3745968464476578474
+      kirby sprites_9: -8094772347313768254
+      kirby sprites_90: 8302959343717593120
+      kirby sprites_91: 6520461457127360220
+      kirby sprites_92: -6064512174091319072
+      kirby sprites_93: -6452408442867037282
+      kirby sprites_94: -9200248887682299571
+      kirby sprites_95: -2624910933569210075
+      kirby sprites_96: 158761859857911730
+      kirby sprites_97: 5109361094274587080
+      kirby sprites_98: 1608781565160667926
+      kirby sprites_99: 1405431748001850638
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
